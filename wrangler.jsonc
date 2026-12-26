@@ -17,5 +17,8 @@
   },
   "durable_objects": { "bindings": [{ "name": "CAMPUS", "class_name": "Campus" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Campus"] }],
+  "previews": {
+    "durable_objects": { "bindings": [{ "name": "CAMPUS", "class_name": "Campus" }] }
+  },
   "observability": { "enabled": true }
 }
